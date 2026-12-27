@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+  margin: 0
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #eaf4f8;
+  color: #0d2b45;
+  padding: 24px;
+  line-height: 1.5
+}
+
+h1 {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  line-height: 1.15;
+  color: #00658f
+}
+
+#kartu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 48px;
+  margin: 20px 0;
+  border-block: 2px solid #00aed6;
+  padding: 12px 0
+}
+
+dd {
+  font-size: 2rem;
+  font-weight: 700
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px
+}
+
+section {
+  background: #fff;
+  padding: 16px;
+  min-width: 0
+}
+
+section div {
+  position: relative;
+  height: 320px
+}
+
+h2 {
+  font-size: 1rem;
+  margin-bottom: 10px
+}
+
+.lebar {
+  grid-column: 1/-1
+}
+
+footer {
+  margin-top: 16px;
+  font-size: .85rem
+}
+
+@media(max-width:720px) {
+  body {
+    padding: 14px
+  }
+
+  main {
+    grid-template-columns: 1fr
+  }
+}
+
+header {
+  background: #00658f;
+  color: #fff;
+  text-align: center;
+  padding: 28px 16px;
+  margin: -24px -24px 0
+}
+
+header h1 {
+  color: #fff
+}
+
+#kartu {
+  justify-content: center;
+  text-align: center
+}
+
+@media(max-width:720px) {
+  header {
+    margin: -14px -14px 0
+  }
+}
+
+header {
+  background: #08519c
+}
+
+#kartu {
+  border-color: #4292c6
+}

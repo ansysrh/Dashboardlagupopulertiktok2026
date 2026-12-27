@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Lagu Populer TikTok 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Dashboard Lagu Populer TikTok 2026</h1>
+    <p>Lagu populer yang dibuat 1 Januari sampai 22 November 2026.</p>
+  </header>
+  <dl id="kartu"></dl>
+  <main>
+    <section class="lebar">
+      <h2>Jumlah lagu populer menurut bulan dibuat</h2>
+      <div><canvas id="garis"></canvas></div>
+    </section>
+    <section>
+      <h2>10 wilayah dengan lagu populer terbanyak</h2>
+      <div><canvas id="batang"></canvas></div>
+    </section>
+    <section>
+      <h2>Komposisi bahasa</h2>
+      <div><canvas id="pai"></canvas></div>
+    </section>
+    <section>
+      <h2>Durasi lagu dan jumlah pemakaian</h2>
+      <div><canvas id="sebar"></canvas></div>
+    </section>
+    <section>
+      <h2>Durasi lagu populer</h2>
+      <div><canvas id="durasi"></canvas></div>
+    </section>
+  </main>
+  <footer>Sumber: <a href="https://www.kaggle.com/datasets/tikultra/tiktok-popular-and-trending-songs-2026">Kaggle,
+      TikTok Popular &amp; Trending Songs 2026</a>.</footer>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
