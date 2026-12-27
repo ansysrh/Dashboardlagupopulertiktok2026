@@ -1,6 +1,6 @@
 # Dashboard Lagu Populer TikTok 2026
 
-## Judul dan Tujuan Dashboard
+## Tujuan Dashboard
 **Dashboard Lagu Populer TikTok 2026** menyajikan karakteristik lagu populer di TikTok yang dibuat pada 2026: waktu dibuat, wilayah, bahasa, durasi, dan jumlah pemakaiannya dalam video.
 
 ## Sumber dan Deskripsi Dataset
