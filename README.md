@@ -42,4 +42,4 @@ Diagram sebar ini memperlihatkan hubungan antara durasi lagu dan jumlah video ya
 Grafik batang ini mengelompokkan lagu populer berdasarkan durasinya. Rentang 31–60 detik paling banyak dengan 101 lagu (41,9%), diikuti 16–30 detik sebanyak 74 (30,7%), lebih dari 60 detik 41 (17,0%), dan 1–15 detik 25 (10,4%). Dengan demikian, sebagian besar lagu populer pada data ini berdurasi 16 sampai 60 detik.
 
 ## Link Deployment Aplikasi
-[(isi dengan URL Vercel)](https://dashboardlagupopulertiktok2026.vercel.app)
+[(Dashboard Lagu Populer TikTok 2026)](https://dashboardlagupopulertiktok2026.vercel.app)
